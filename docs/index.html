@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agente IA – Política de privacidad / Privacy Policy</title>
+<meta name="description" content="Política de privacidad de la app Agente IA para Android. Privacy policy of the Agente IA Android app.">
+<style>
+  :root { --bg:#0f172a; --card:#111c33; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --line:#1e293b; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#f8fafc; --card:#ffffff; --text:#0f172a; --muted:#475569; --accent:#0369a1; --line:#e2e8f0; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  header { position:sticky; top:0; background:var(--bg); border-bottom:1px solid var(--line); z-index:1; }
+  .bar { max-width:860px; margin:0 auto; padding:12px 20px; display:flex; gap:12px; align-items:center; justify-content:space-between; flex-wrap:wrap; }
+  .brand { font-weight:700; }
+  nav a { color:var(--text); text-decoration:none; padding:6px 14px; border:1px solid var(--line); border-radius:999px; margin-left:6px; font-size:14px; }
+  nav a:hover, nav a:focus { border-color:var(--accent); color:var(--accent); }
+  main { max-width:860px; margin:0 auto; padding:8px 20px 48px; }
+  section.lang { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:8px 24px 24px; margin-top:24px; }
+  h1 { font-size:1.6rem; line-height:1.25; margin:20px 0 4px; }
+  h2 { font-size:1.15rem; margin:28px 0 8px; color:var(--accent); }
+  p, li { color:var(--text); }
+  .meta { color:var(--muted); font-size:14px; margin:0 0 12px; }
+  .box { border-left:3px solid var(--accent); padding:8px 14px; margin:12px 0; color:var(--muted); }
+  table { width:100%; border-collapse:collapse; font-size:14px; margin:8px 0; }
+  th, td { text-align:left; vertical-align:top; padding:8px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; }
+  .scroll { overflow-x:auto; }
+  a { color:var(--accent); }
+  code { font-size:13px; }
+  footer { text-align:center; color:var(--muted); font-size:13px; padding:24px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <span class="brand">🤖 Agente IA</span>
+    <nav aria-label="Idioma / Language"><a href="#es" hreflang="es">Español</a><a href="#en" hreflang="en">English</a></nav>
+  </div>
+</header>
+<main>
+
+<!-- ============================================================ ESPAÑOL -->
+<section class="lang" id="es" lang="es">
+<h1>Política de privacidad de Agente IA</h1>
+<p class="meta">Última actualización: 11 de diciembre de 2026 · Se aplica a la app Android «Agente IA» (Google Play, <code>com.agente.ia.play</code>) y a su versión completa (<code>com.agente.ia</code>).</p>
+
+<div class="box">En resumen: Agente IA no tiene servidores propios, no muestra anuncios, no usa analítica y no vende datos. Lo que pides y el contexto necesario se envían solo al proveedor de inteligencia artificial que tú configuras (o a tu propio servidor) para responderte. El resto se queda cifrado o guardado únicamente en tu teléfono.</div>
+
+<h2>1. Responsable y contacto</h2>
+<p>Responsable: <strong>Luis Alvaro Jimenez Mendoza</strong>, desarrollador independiente de Agente IA.<br>
+Correo de contacto: <a href="mailto:mendo20888@gmail.com">mendo20888@gmail.com</a></p>
+
+<h2>2. Qué datos trata la app y para qué</h2>
+<div class="scroll"><table>
+<tr><th>Dato</th><th>Cuándo</th><th>Para qué y a dónde va</th></tr>
+<tr><td>Tus órdenes (texto)</td><td>Cada vez que escribes o dices una orden</td><td>Se envían al proveedor de IA que configuraste para generar la respuesta o la siguiente acción. Se guarda en memoria una conversación reciente (máximo 6 turnos) para dar contexto.</td></tr>
+<tr><td>Voz</td><td>Al pulsar 🎤, en el modo manos libres o al confirmar por voz</td><td>La transcribe el reconocedor de voz del sistema Android (por ejemplo, el de Google o el del propio dispositivo). La app <strong>no graba ni guarda audio</strong>: solo recibe el texto transcrito.</td></tr>
+<tr><td>Contexto de pantalla y captura (asistente digital, <code>VoiceInteractionService</code>)</td><td>Solo cuando invocas Agente IA como asistente y es Pro; la captura solo si activas «Visión»</td><td>Android entrega a la app el texto de la pantalla actual (nunca los campos de contraseña) y, si lo permites, una captura. Se procesa en memoria RAM, se envía al proveedor de IA junto a tu orden y la captura se borra de la memoria justo después del envío. No se guarda en disco.</td></tr>
+<tr><td>Contenido de pantalla (versión completa, servicio de accesibilidad)</td><td>Solo mientras ejecuta una tarea que tú pediste, tras aceptar una explicación y activar el servicio</td><td>Lee el texto y los controles de la pantalla (no los campos de contraseña) y, con «Visión», capturas, para decidir el siguiente paso. Se envían solo al proveedor de IA y no se guardan.</td></tr>
+<tr><td>Fotos de la cámara</td><td>Cuando pides una foto o un selfie, o adjuntas una foto</td><td>Se toman con la cámara del dispositivo (API Camera2 de Android) y se guardan en tu galería (Imágenes/AgenteIA). Se envían a la IA solo si forman parte de la tarea, por ejemplo para analizarla.</td></tr>
+<tr><td>Imágenes y textos compartidos</td><td>Cuando compartes contenido con Agente IA o adjuntas una imagen</td><td>Se envían al proveedor de IA con tu orden.</td></tr>
+<tr><td>Contactos</td><td>Solo cuando pides llamar o escribir a alguien por su nombre, con permiso concedido en ese momento</td><td>Se busca ese nombre en tu agenda y solo las coincidencias (nombre, teléfono, correo) se envían a la IA para completar la acción. La agenda no se copia ni se sube.</td></tr>
+<tr><td>Información del dispositivo</td><td>Solo si preguntas por el estado del teléfono</td><td>Batería, red, almacenamiento, modelo y versión de Android, enviados a la IA para responderte.</td></tr>
+<tr><td>Notificaciones (versión completa)</td><td>Solo si pides que te las lea</td><td>Se leen en memoria y se envían a la IA para resumirlas.</td></tr>
+<tr><td>Ajustes, notas, rutinas e instrucciones personalizadas</td><td>Cuando los creas</td><td>Se guardan solo en tu teléfono. Las instrucciones personalizadas se añaden a las peticiones a tu proveedor de IA.</td></tr>
+<tr><td>Claves API</td><td>Cuando las escribes en Ajustes</td><td>Se guardan cifradas con Android Keystore (AES-256-GCM) y solo salen del teléfono para autenticarte ante el proveedor que elegiste.</td></tr>
+<tr><td>Reportes de respuestas de la IA</td><td>Cuando pulsas ⚑ Reportar</td><td>Se guardan en el teléfono. Si decides enviarlos, se abre tu app de correo con el reporte dirigido a la dirección de contacto.</td></tr>
+</table></div>
+
+<h2>3. Proveedores de inteligencia artificial elegidos por ti (BYOK)</h2>
+<p>Agente IA no incluye un servicio de IA propio. Tú decides a quién se envían tus datos al configurar el proveedor y tu propia clave: Google Gemini, Groq, OpenRouter, Mistral, Cerebras, DeepSeek, OpenAI, Anthropic, cualquier servicio compatible con OpenAI o tu propio servidor local (llama.cpp, Ollama). Cada proveedor trata los datos según su propia política de privacidad y sus condiciones, que debes revisar. Si usas tu propio servidor en tu red local, los datos no salen de tu red.</p>
+
+<h2>4. Compras dentro de la app (Google Play Billing)</h2>
+<p>En la versión de Google Play, «Agente IA Pro» se compra con un pago único (producto <code>pro_unlock</code>) a través de Google Play. El pago lo procesa Google según la <a href="https://policies.google.com/privacy" rel="noopener">Política de privacidad de Google</a>. La app nunca ve tus datos de pago. Solo recibe de Google Play el estado de la compra para activar Pro, y guarda ese estado cifrado en el teléfono. La versión completa no contiene ningún sistema de pago.</p>
+
+<h2>5. Permisos que usa la app</h2>
+<ul>
+<li><strong>Internet y estado de la red</strong>: comunicarse con el proveedor de IA que elegiste.</li>
+<li><strong>Micrófono</strong>: dictar órdenes, confirmar por voz y el modo manos libres, que funciona como servicio en primer plano de tipo micrófono con notificación siempre visible y solo se activa cuando tú lo enciendes.</li>
+<li><strong>Cámara</strong>: fotos y selfies que pides.</li>
+<li><strong>Contactos</strong>: buscar el nombre que dices al llamar o escribir.</li>
+<li><strong>Notificaciones</strong>: mostrar el aviso del modo manos libres.</li>
+<li><strong>Alarmas</strong>: crear alarmas y temporizadores en el reloj del sistema.</li>
+<li><strong>Facturación de Google Play</strong>: compra de Agente IA Pro (solo versión Google Play).</li>
+<li><strong>Asistente digital</strong>: si eliges Agente IA como asistente del sistema (solo versión Google Play).</li>
+<li><strong>Servicio de accesibilidad</strong>: solo en la versión completa, tras una explicación destacada y tu aceptación.</li>
+</ul>
+<p>Micrófono, cámara y contactos se piden en el momento de usarlos, nunca al abrir la app.</p>
+
+<h2>6. Lo que no hacemos</h2>
+<ul>
+<li>No tenemos servidores que reciban tus datos.</li>
+<li>No mostramos publicidad ni usamos herramientas de analítica o seguimiento.</li>
+<li>No vendemos ni compartimos datos con terceros con fines comerciales.</li>
+<li>No hacemos copias de seguridad en la nube de los datos de la app: están desactivadas.</li>
+</ul>
+
+<h2>7. Seguridad</h2>
+<p>Las conexiones con proveedores en Internet usan siempre HTTPS. Solo se permite HTTP sin cifrar hacia direcciones de tu red local privada (por ejemplo 192.168.x.x o <code>.local</code>) para usar tu propio servidor. Las claves y el estado de la compra se cifran con Android Keystore. Las acciones críticas (llamar, enviar mensajes o correos, fotos, compartir y, en la versión completa, pagos, borrados, ajustes del sistema y apps de banca o contraseñas) siempre requieren tu confirmación.</p>
+
+<h2>8. Conservación y eliminación</h2>
+<p>Los datos guardados en el teléfono se conservan hasta que los borras. Puedes borrar la conversación con 🗑, borrar los datos de la app desde los ajustes de Android o desinstalarla. Como no tenemos servidores, el desarrollador no conserva datos tuyos. Lo enviado a tu proveedor de IA se rige por sus plazos de conservación. Para cualquier solicitud, escribe a <a href="mailto:mendo20888@gmail.com">mendo20888@gmail.com</a>.</p>
+
+<h2>9. Tus derechos</h2>
+<p>Según el Reglamento General de Protección de Datos (RGPD) y la normativa aplicable, puedes solicitar acceso, rectificación, supresión, limitación u oposición, y presentar una reclamación ante tu autoridad de protección de datos. Como los datos se quedan en tu dispositivo o en el proveedor de IA que elegiste, la mayoría de estos derechos los ejerces directamente en la app o ante ese proveedor. Te ayudaremos si nos escribes.</p>
+
+<h2>10. Menores</h2>
+<p>Agente IA no está dirigida a menores de 16 años y no recopila datos de menores a sabiendas.</p>
+
+<h2>11. Cambios</h2>
+<p>Si esta política cambia, publicaremos la nueva versión en esta página con su fecha de actualización.</p>
+</section>
+
+<!-- ============================================================ ENGLISH -->
+<section class="lang" id="en" lang="en">
+<h1>Agente IA Privacy Policy</h1>
+<p class="meta">Last updated: December 11, 2026 · Applies to the Android app "Agente IA" (Google Play, <code>com.agente.ia.play</code>) and its full version (<code>com.agente.ia</code>).</p>
+
+<div class="box">In short: Agente IA has no servers of its own, shows no ads, uses no analytics and does not sell data. Your requests and the context needed are sent only to the artificial intelligence provider you configure (or to your own server) in order to answer you. Everything else stays encrypted or stored only on your phone.</div>
+
+<h2>1. Controller and contact</h2>
+<p>Controller: <strong>Luis Alvaro Jimenez Mendoza</strong>, independent developer of Agente IA.<br>
+Contact email: <a href="mailto:mendo20888@gmail.com">mendo20888@gmail.com</a></p>
+
+<h2>2. What data the app processes and why</h2>
+<div class="scroll"><table>
+<tr><th>Data</th><th>When</th><th>Purpose and destination</th></tr>
+<tr><td>Your requests (text)</td><td>Every time you type or say a request</td><td>Sent to the AI provider you configured to generate the answer or the next action. A short recent conversation (up to 6 turns) is kept in memory for context.</td></tr>
+<tr><td>Voice</td><td>When you tap 🎤, in hands-free mode or when confirming by voice</td><td>Transcribed by the Android system speech recognizer (for example Google's or the on-device one). The app <strong>does not record or store audio</strong>: it only receives the transcribed text.</td></tr>
+<tr><td>Screen context and screenshot (digital assistant, <code>VoiceInteractionService</code>)</td><td>Only when you invoke Agente IA as the assistant and you have Pro; the screenshot only if you enable "Vision"</td><td>Android gives the app the text of the current screen (never password fields) and, if you allow it, a screenshot. It is processed in RAM, sent to the AI provider with your request, and the screenshot is deleted from memory right after it is sent. Nothing is written to disk.</td></tr>
+<tr><td>Screen content (full version, accessibility service)</td><td>Only while running a task you asked for, after accepting a disclosure and turning the service on</td><td>Reads on-screen text and controls (not password fields) and, with "Vision", screenshots, to decide the next step. Sent only to the AI provider and not stored.</td></tr>
+<tr><td>Camera photos</td><td>When you ask for a photo or selfie, or attach a photo</td><td>Taken with the device camera (Android Camera2 API) and saved to your gallery (Pictures/AgenteIA). Sent to the AI only when part of the task, for example to analyze it.</td></tr>
+<tr><td>Shared images and text</td><td>When you share content with Agente IA or attach an image</td><td>Sent to the AI provider with your request.</td></tr>
+<tr><td>Contacts</td><td>Only when you ask to call or write to someone by name, with permission granted at that moment</td><td>That name is looked up in your address book and only the matches (name, phone number, email) are sent to the AI to complete the action. The address book is never copied or uploaded.</td></tr>
+<tr><td>Device information</td><td>Only if you ask about the phone status</td><td>Battery, network, storage, model and Android version, sent to the AI to answer you.</td></tr>
+<tr><td>Notifications (full version)</td><td>Only if you ask the app to read them</td><td>Read in memory and sent to the AI to summarize them.</td></tr>
+<tr><td>Settings, notes, routines and custom instructions</td><td>When you create them</td><td>Stored only on your phone. Custom instructions are added to the requests to your AI provider.</td></tr>
+<tr><td>API keys</td><td>When you enter them in Settings</td><td>Stored encrypted with Android Keystore (AES-256-GCM) and only leave the phone to authenticate you with the provider you chose.</td></tr>
+<tr><td>Reports of AI answers</td><td>When you tap ⚑ Report</td><td>Stored on the phone. If you choose to send one, your email app opens with the report addressed to the contact address.</td></tr>
+</table></div>
+
+<h2>3. AI providers chosen by you (BYOK)</h2>
+<p>Agente IA does not include an AI service of its own. You decide who receives your data by configuring the provider and your own key: Google Gemini, Groq, OpenRouter, Mistral, Cerebras, DeepSeek, OpenAI, Anthropic, any OpenAI-compatible service or your own local server (llama.cpp, Ollama). Each provider processes data under its own privacy policy and terms, which you should review. If you use your own server on your local network, the data does not leave your network.</p>
+
+<h2>4. In-app purchases (Google Play Billing)</h2>
+<p>In the Google Play version, "Agente IA Pro" is bought with a one-time payment (product <code>pro_unlock</code>) through Google Play. Payment is processed by Google under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. The app never sees your payment details. It only receives the purchase status from Google Play to activate Pro, and stores that status encrypted on the phone. The full version contains no payment system.</p>
+
+<h2>5. Permissions used by the app</h2>
+<ul>
+<li><strong>Internet and network state</strong>: to talk to the AI provider you chose.</li>
+<li><strong>Microphone</strong>: dictating requests, voice confirmations and hands-free mode. Hands-free runs as a microphone foreground service with an always-visible notification and only starts when you turn it on.</li>
+<li><strong>Camera</strong>: photos and selfies you ask for.</li>
+<li><strong>Contacts</strong>: looking up the name you say when calling or writing.</li>
+<li><strong>Notifications</strong>: showing the hands-free notice.</li>
+<li><strong>Alarms</strong>: creating alarms and timers in the system clock.</li>
+<li><strong>Google Play billing</strong>: buying Agente IA Pro (Google Play version only).</li>
+<li><strong>Digital assistant</strong>: if you choose Agente IA as the system assistant (Google Play version only).</li>
+<li><strong>Accessibility service</strong>: full version only, after a prominent disclosure and your acceptance.</li>
+</ul>
+<p>Microphone, camera and contacts are requested at the moment you use them, never when the app opens.</p>
+
+<h2>6. What we do not do</h2>
+<ul>
+<li>We have no servers that receive your data.</li>
+<li>We show no advertising and use no analytics or tracking tools.</li>
+<li>We do not sell or share data with third parties for commercial purposes.</li>
+<li>We make no cloud backups of the app's data: they are disabled.</li>
+</ul>
+
+<h2>7. Security</h2>
+<p>Connections to providers on the Internet always use HTTPS. Unencrypted HTTP is only allowed to addresses on your private local network (for example 192.168.x.x or <code>.local</code>) so you can use your own server. Keys and the purchase status are encrypted with Android Keystore. Critical actions (calling, sending messages or emails, photos, sharing and, in the full version, payments, deletions, system settings and banking or password apps) always require your confirmation.</p>
+
+<h2>8. Retention and deletion</h2>
+<p>Data stored on the phone is kept until you delete it. You can clear the conversation with 🗑, clear the app's data in Android settings or uninstall the app. Because there are no servers, the developer keeps none of your data. What is sent to your AI provider follows that provider's retention periods. For any request, write to <a href="mailto:mendo20888@gmail.com">mendo20888@gmail.com</a>.</p>
+
+<h2>9. Your rights</h2>
+<p>Under the General Data Protection Regulation (GDPR) and applicable law, you may request access, rectification, erasure, restriction or objection, and you may lodge a complaint with your data protection authority. Since data stays on your device or with the AI provider you chose, most of these rights are exercised directly in the app or with that provider. We will help if you write to us.</p>
+
+<h2>10. Children</h2>
+<p>Agente IA is not directed to children under 16 and does not knowingly collect data from children.</p>
+
+<h2>11. Changes</h2>
+<p>If this policy changes, we will publish the new version on this page with its update date.</p>
+</section>
+</main>
+<footer>Agente IA · Luis Alvaro Jimenez Mendoza · <a href="mailto:mendo20888@gmail.com">mendo20888@gmail.com</a></footer>
+</body>
+</html>
