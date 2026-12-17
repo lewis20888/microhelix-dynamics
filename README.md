@@ -37,7 +37,7 @@ Agente personal para tu teléfono: le hablas o le escribes y ejecuta la tarea po
 
 Agente IA es gratis. Si te resulta útil, puedes invitar a un café con una donación voluntaria por **[PayPal](https://www.paypal.com/donate/?business=mendo20888%40gmail.com&currency_code=EUR)**. Donar no desbloquea nada: todo está incluido.
 
-Contacto: mendo20888@gmail.com · [Política de privacidad](https://lewis20888.github.io/microhelix-dynamics/privacy-policy.html)
+Contacto: mendo20888@gmail.com · [Política de privacidad](https://microhelix-dynamics.de/privacy-policy.html)
 
 ---
 
@@ -79,4 +79,4 @@ Personal agent for your phone: talk or type and it carries out the task for you.
 
 Agente IA is free. If it is useful to you, you can buy me a coffee with a voluntary **[PayPal](https://www.paypal.com/donate/?business=mendo20888%40gmail.com&currency_code=EUR)** donation. Donating unlocks nothing: everything is included.
 
-Contact: mendo20888@gmail.com · [Privacy policy](https://lewis20888.github.io/microhelix-dynamics/privacy-policy.html)
+Contact: mendo20888@gmail.com · [Privacy policy](https://microhelix-dynamics.de/privacy-policy.html)
