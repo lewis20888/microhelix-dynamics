@@ -224,6 +224,82 @@
   "top": 1
  },
  {
+  "id": "logo",
+  "type": "image",
+  "title": {
+   "es": "Logotipo con nombre",
+   "it": "Logo con nome",
+   "de": "Logo mit Namen",
+   "en": "Logo with a name"
+  },
+  "note": {
+   "es": "Calidad alta; letras legibles",
+   "it": "Alta qualità; lettere leggibili",
+   "de": "Hohe Qualität; lesbare Schrift",
+   "en": "High quality; legible lettering"
+  },
+  "def": {
+   "es": "una cafetería llamada \"LUNA CAFÉ\"",
+   "it": "un bar chiamato \"LUNA CAFÉ\"",
+   "de": "ein Café namens \"LUNA CAFÉ\"",
+   "en": "a coffee shop called \"LUNA CAFÉ\""
+  },
+  "prompt": "A clean minimalist logo design for {x}, bold perfectly legible lettering, simple flat icon, two colors, centered on a plain white background, professional brand identity",
+  "size": "sq",
+  "quality": "high",
+  "top": 1
+ },
+ {
+  "id": "menu",
+  "type": "image",
+  "title": {
+   "es": "Pizarra de menú",
+   "it": "Lavagna del menù",
+   "de": "Menütafel",
+   "en": "Menu board"
+  },
+  "note": {
+   "es": "Para tu bar o restaurante",
+   "it": "Per il tuo bar o ristorante",
+   "de": "Für Bar oder Restaurant",
+   "en": "For your bar or restaurant"
+  },
+  "def": {
+   "es": "con el texto \"MENÚ DEL DÍA 14 €\"",
+   "it": "con il testo \"MENU DEL GIORNO 14 €\"",
+   "de": "mit dem Text \"TAGESMENÜ 14 €\"",
+   "en": "with the text \"MENU OF THE DAY 14 €\""
+  },
+  "prompt": "A realistic chalkboard menu sign hanging in a cozy restaurant, {x} hand-lettered in white chalk, perfectly legible text, small chalk drawings of food, warm evening light, photorealistic",
+  "size": "po",
+  "quality": "high"
+ },
+ {
+  "id": "invitacion",
+  "type": "image",
+  "title": {
+   "es": "Invitación",
+   "it": "Invito",
+   "de": "Einladung",
+   "en": "Invitation"
+  },
+  "note": {
+   "es": "Bodas, cumpleaños, fiestas",
+   "it": "Matrimoni, compleanni, feste",
+   "de": "Hochzeit, Geburtstag, Party",
+   "en": "Weddings, birthdays, parties"
+  },
+  "def": {
+   "es": "un cumpleaños, con el texto \"FIESTA 30 · SÁBADO 20 H\"",
+   "it": "un compleanno, con il testo \"FESTA 30 · SABATO ORE 20\"",
+   "de": "einen Geburtstag, mit dem Text \"PARTY 30 · SAMSTAG 20 UHR\"",
+   "en": "a birthday, with the text \"PARTY 30 · SATURDAY 8 PM\""
+  },
+  "prompt": "An elegant printed invitation card for {x}, that line is the only text on the card, large refined typography, perfectly legible, no other words, generous empty space, delicate floral illustrations, flat lay on a linen tablecloth, soft natural light",
+  "size": "po",
+  "quality": "high"
+ },
+ {
   "id": "v-naturaleza",
   "type": "video",
   "title": {
@@ -233,10 +309,10 @@
    "en": "Nature scene"
   },
   "note": {
-   "es": "Dos segundos que respiran",
-   "it": "Due secondi che respirano",
-   "de": "Zwei Sekunden, die leben",
-   "en": "Two seconds that breathe"
+   "es": "Cinco segundos que respiran",
+   "it": "Cinque secondi che respirano",
+   "de": "Fünf Sekunden, die leben",
+   "en": "Five seconds that breathe"
   },
   "def": {
    "es": "un zorro camina por la nieve",
@@ -246,7 +322,7 @@
   },
   "prompt": "{x}, slow tracking shot, soft morning light, realistic, natural motion, cinematic",
   "size": "la",
-  "seconds": 2,
+  "seconds": 5,
   "top": 1
  },
  {
@@ -272,7 +348,7 @@
   },
   "prompt": "commercial shot of {x}, camera slowly orbits, studio light, dark background, steam, macro, realistic",
   "size": "la",
-  "seconds": 2
+  "seconds": 5
  },
  {
   "id": "v-ciudad",
@@ -284,10 +360,10 @@
    "en": "Drone flight"
   },
   "note": {
-   "es": "Vista desde un dron",
-   "it": "Vista da un drone",
-   "de": "Blick aus der Drohne",
-   "en": "Seen from a drone"
+   "es": "10 s de vuelo sin cortes",
+   "it": "10 s di volo senza tagli",
+   "de": "10 s Flug ohne Schnitt",
+   "en": "10 s of uninterrupted flight"
   },
   "def": {
    "es": "un pueblo de los Alpes nevado al atardecer",
@@ -297,7 +373,59 @@
   },
   "prompt": "aerial drone shot flying forward over {x}, warm window lights, realistic, smooth camera motion, cinematic",
   "size": "la",
-  "seconds": 3
+  "seconds": 10,
+  "top": 1
+ },
+ {
+  "id": "v-olas",
+  "type": "video",
+  "title": {
+   "es": "Olas al atardecer",
+   "it": "Onde al tramonto",
+   "de": "Wellen im Abendlicht",
+   "en": "Waves at sunset"
+  },
+  "note": {
+   "es": "10 s para fondos y redes",
+   "it": "10 s per sfondi e social",
+   "de": "10 s für Hintergründe und Social Media",
+   "en": "10 s for backgrounds and social media"
+  },
+  "def": {
+   "es": "olas suaves en una playa de arena dorada",
+   "it": "onde leggere su una spiaggia dorata",
+   "de": "sanfte Wellen an einem goldenen Sandstrand",
+   "en": "gentle waves on a golden sandy beach"
+  },
+  "prompt": "{x} at sunset, camera glides slowly along the shoreline, golden light, continuous gentle motion, realistic, cinematic",
+  "size": "la",
+  "seconds": 10,
+  "top": 1
+ },
+ {
+  "id": "v-cielo",
+  "type": "video",
+  "title": {
+   "es": "Cielo en timelapse",
+   "it": "Cielo in timelapse",
+   "de": "Himmel im Zeitraffer",
+   "en": "Sky timelapse"
+  },
+  "note": {
+   "es": "Nubes que no paran durante 10 s",
+   "it": "Nuvole in movimento per 10 s",
+   "de": "Wolken, die 10 s lang ziehen",
+   "en": "Clouds moving for 10 s"
+  },
+  "def": {
+   "es": "nubes sobre montañas nevadas",
+   "it": "nuvole sopra montagne innevate",
+   "de": "Wolken über verschneiten Bergen",
+   "en": "clouds over snowy mountains"
+  },
+  "prompt": "timelapse of {x}, clouds flowing steadily across the sky, static camera, dramatic light, realistic, cinematic",
+  "size": "la",
+  "seconds": 10
  },
  {
   "id": "m-silla",
@@ -345,5 +473,51 @@
    "en": "a stone owl"
   },
   "prompt": "small statue of {x}"
+ },
+ {
+  "id": "m-juguete",
+  "type": "mesh3d",
+  "title": {
+   "es": "Juguete en 3D",
+   "it": "Giocattolo in 3D",
+   "de": "Spielzeug in 3D",
+   "en": "Toy in 3D"
+  },
+  "note": {
+   "es": "Para juegos, AR o imprimir",
+   "it": "Per giochi, AR o stampa",
+   "de": "Für Spiele, AR oder Druck",
+   "en": "For games, AR or printing"
+  },
+  "def": {
+   "es": "un robot de juguete de hojalata",
+   "it": "un robot giocattolo di latta",
+   "de": "ein Blechspielzeug-Roboter",
+   "en": "a tin toy robot"
+  },
+  "prompt": "{x}, toy, single object"
+ },
+ {
+  "id": "m-jarron",
+  "type": "mesh3d",
+  "title": {
+   "es": "Objeto de decoración",
+   "it": "Oggetto d'arredo",
+   "de": "Deko-Objekt",
+   "en": "Decor object"
+  },
+  "note": {
+   "es": "Para tienda online o realidad aumentada",
+   "it": "Per negozio online o realtà aumentata",
+   "de": "Für Onlineshop oder AR",
+   "en": "For online shops or AR"
+  },
+  "def": {
+   "es": "un jarrón de cerámica azul",
+   "it": "un vaso di ceramica blu",
+   "de": "eine blaue Keramikvase",
+   "en": "a blue ceramic vase"
+  },
+  "prompt": "{x}, a single decorative object, only one, alone"
  }
 ]
