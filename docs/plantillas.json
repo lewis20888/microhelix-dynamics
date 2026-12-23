@@ -1,0 +1,349 @@
+[
+ {
+  "id": "producto",
+  "type": "image",
+  "title": {
+   "es": "Foto de producto",
+   "it": "Foto di prodotto",
+   "de": "Produktfoto",
+   "en": "Product photo"
+  },
+  "note": {
+   "es": "Para tu tienda o tu menú",
+   "it": "Per il tuo negozio o menù",
+   "de": "Für Shop oder Speisekarte",
+   "en": "For your shop or menu"
+  },
+  "def": {
+   "es": "una botella de perfume de cristal",
+   "it": "una bottiglia di profumo in vetro",
+   "de": "ein gläserner Parfümflakon",
+   "en": "a glass perfume bottle"
+  },
+  "prompt": "professional product photography of {x}, on a marble table, soft window light, shallow depth of field, elegant background, high detail, 85mm",
+  "size": "sq",
+  "top": 1
+ },
+ {
+  "id": "plato",
+  "type": "image",
+  "title": {
+   "es": "Plato de restaurante",
+   "it": "Piatto da ristorante",
+   "de": "Restaurantgericht",
+   "en": "Restaurant dish"
+  },
+  "note": {
+   "es": "Fotos apetitosas de comida",
+   "it": "Foto di cibo appetitose",
+   "de": "Appetitliche Food-Fotos",
+   "en": "Mouth-watering food shots"
+  },
+  "def": {
+   "es": "espaguetis con tomate y albahaca",
+   "it": "spaghetti al pomodoro e basilico",
+   "de": "Spaghetti mit Tomaten und Basilikum",
+   "en": "spaghetti with tomato and basil"
+  },
+  "prompt": "food photography of {x}, on a ceramic plate, rustic wooden table, steam, warm side light, restaurant, macro detail, appetizing",
+  "size": "sq",
+  "top": 1
+ },
+ {
+  "id": "paisaje",
+  "type": "image",
+  "title": {
+   "es": "Paisaje de cine",
+   "it": "Paesaggio da film",
+   "de": "Filmreife Landschaft",
+   "en": "Cinematic landscape"
+  },
+  "note": {
+   "es": "Fondos anchos y con ambiente",
+   "it": "Sfondi ampi e suggestivi",
+   "de": "Weite Bilder mit Stimmung",
+   "en": "Wide, moody backdrops"
+  },
+  "def": {
+   "es": "un lago en los Alpes al amanecer con niebla",
+   "it": "un lago nelle Alpi all’alba con nebbia",
+   "de": "ein Alpensee im Morgennebel",
+   "en": "an alpine lake at dawn with mist"
+  },
+  "prompt": "cinematic wide shot of {x}, dramatic volumetric light, highly detailed, epic scenery, atmospheric, film still",
+  "size": "la",
+  "top": 1
+ },
+ {
+  "id": "acuarela",
+  "type": "image",
+  "title": {
+   "es": "Acuarela",
+   "it": "Acquerello",
+   "de": "Aquarell",
+   "en": "Watercolor"
+  },
+  "note": {
+   "es": "Ilustración suave sobre papel",
+   "it": "Illustrazione delicata su carta",
+   "de": "Zarte Illustration auf Papier",
+   "en": "Soft illustration on paper"
+  },
+  "def": {
+   "es": "un faro junto al mar",
+   "it": "un faro sul mare",
+   "de": "ein Leuchtturm am Meer",
+   "en": "a lighthouse by the sea"
+  },
+  "prompt": "loose watercolor painting of {x}, white paper, soft pigments, splashes, delicate ink lines, illustration",
+  "size": "po"
+ },
+ {
+  "id": "mascota",
+  "type": "image",
+  "title": {
+   "es": "Mascota de dibujos",
+   "it": "Mascotte a cartoni",
+   "de": "Cartoon-Maskottchen",
+   "en": "Cartoon mascot"
+  },
+  "note": {
+   "es": "Un personaje propio y alegre",
+   "it": "Un personaggio tuo e allegro",
+   "de": "Eine fröhliche eigene Figur",
+   "en": "A cheerful character of your own"
+  },
+  "def": {
+   "es": "un zorro cocinero",
+   "it": "una volpe cuoca",
+   "de": "ein Fuchs als Koch",
+   "en": "a fox chef"
+  },
+  "prompt": "adorable 3d animated movie mascot, {x}, one single furry animal character, animal face with snout, fluffy fur, sitting, big eyes, soft studio light, pastel background",
+  "negative": "human, girl, woman, boy, skirt, two characters, duplicate, clone",
+  "size": "sq",
+  "top": 1
+ },
+ {
+  "id": "ciudad",
+  "type": "image",
+  "title": {
+   "es": "Ciudad futurista",
+   "it": "Città futuristica",
+   "de": "Stadt der Zukunft",
+   "en": "Future city"
+  },
+  "note": {
+   "es": "Luces de neón y lluvia",
+   "it": "Luci al neon e pioggia",
+   "de": "Neonlicht und Regen",
+   "en": "Neon lights and rain"
+  },
+  "def": {
+   "es": "una calle de Viena en el año 2150",
+   "it": "una via di Vienna nel 2150",
+   "de": "eine Wiener Gasse im Jahr 2150",
+   "en": "a Vienna street in the year 2150"
+  },
+  "prompt": "{x}, futuristic city, neon reflections on wet pavement, night, flying vehicles, cinematic, highly detailed concept art",
+  "size": "po",
+  "top": 1
+ },
+ {
+  "id": "interior",
+  "type": "image",
+  "title": {
+   "es": "Interior de casa",
+   "it": "Interno di casa",
+   "de": "Wohnraum",
+   "en": "Home interior"
+  },
+  "note": {
+   "es": "Ideas para decorar",
+   "it": "Idee per arredare",
+   "de": "Ideen zum Einrichten",
+   "en": "Decorating ideas"
+  },
+  "def": {
+   "es": "un salón pequeño con plantas y luz cálida",
+   "it": "un piccolo soggiorno con piante e luce calda",
+   "de": "ein kleines Wohnzimmer mit Pflanzen und warmem Licht",
+   "en": "a small living room with plants and warm light"
+  },
+  "prompt": "interior design photography of {x}, scandinavian style, natural materials, architectural digest, realistic, wide angle",
+  "size": "la"
+ },
+ {
+  "id": "fantasia",
+  "type": "image",
+  "title": {
+   "es": "Criatura fantástica",
+   "it": "Creatura fantastica",
+   "de": "Fantasiewesen",
+   "en": "Fantasy creature"
+  },
+  "note": {
+   "es": "Para cuentos y juegos",
+   "it": "Per storie e giochi",
+   "de": "Für Geschichten und Spiele",
+   "en": "For stories and games"
+  },
+  "def": {
+   "es": "un dragón de cristal en una cueva",
+   "it": "un drago di cristallo in una grotta",
+   "de": "ein Kristalldrache in einer Höhle",
+   "en": "a crystal dragon in a cave"
+  },
+  "prompt": "{x}, fantasy concept art, intricate details, glowing particles, dramatic rim light, masterpiece",
+  "size": "po"
+ },
+ {
+  "id": "cartel",
+  "type": "image",
+  "title": {
+   "es": "Cartel con texto",
+   "it": "Manifesto con testo",
+   "de": "Plakat mit Text",
+   "en": "Poster with text"
+  },
+  "note": {
+   "es": "Calidad alta; revisa las letras",
+   "it": "Alta qualità; controlla le lettere",
+   "de": "Hohe Qualität; Text bitte prüfen",
+   "en": "High quality; check the spelling"
+  },
+  "def": {
+   "es": "un mercado navideño, con el título \"WINTERMARKT 2026\"",
+   "it": "un mercatino di Natale, con il titolo \"WINTERMARKT 2026\"",
+   "de": "ein Weihnachtsmarkt mit dem Titel \"WINTERMARKT 2026\"",
+   "en": "a Christmas market with the title \"WINTERMARKT 2026\""
+  },
+  "prompt": "A beautiful flat vector poster of {x}. Clean composition, bold legible typography, limited color palette, print quality.",
+  "size": "po",
+  "quality": "high",
+  "top": 1
+ },
+ {
+  "id": "v-naturaleza",
+  "type": "video",
+  "title": {
+   "es": "Escena de naturaleza",
+   "it": "Scena nella natura",
+   "de": "Naturszene",
+   "en": "Nature scene"
+  },
+  "note": {
+   "es": "Dos segundos que respiran",
+   "it": "Due secondi che respirano",
+   "de": "Zwei Sekunden, die leben",
+   "en": "Two seconds that breathe"
+  },
+  "def": {
+   "es": "un zorro camina por la nieve",
+   "it": "una volpe cammina nella neve",
+   "de": "ein Fuchs läuft durch den Schnee",
+   "en": "a fox walks through the snow"
+  },
+  "prompt": "{x}, slow tracking shot, soft morning light, realistic, natural motion, cinematic",
+  "size": "la",
+  "seconds": 2,
+  "top": 1
+ },
+ {
+  "id": "v-producto",
+  "type": "video",
+  "title": {
+   "es": "Producto en movimiento",
+   "it": "Prodotto in movimento",
+   "de": "Produkt in Bewegung",
+   "en": "Product in motion"
+  },
+  "note": {
+   "es": "Giro lento para anuncios",
+   "it": "Rotazione lenta per annunci",
+   "de": "Langsame Drehung für Werbung",
+   "en": "Slow spin for ads"
+  },
+  "def": {
+   "es": "una taza de café humeante",
+   "it": "una tazza di caffè fumante",
+   "de": "eine dampfende Tasse Kaffee",
+   "en": "a steaming cup of coffee"
+  },
+  "prompt": "commercial shot of {x}, camera slowly orbits, studio light, dark background, steam, macro, realistic",
+  "size": "la",
+  "seconds": 2
+ },
+ {
+  "id": "v-ciudad",
+  "type": "video",
+  "title": {
+   "es": "Vuelo con dron",
+   "it": "Volo con drone",
+   "de": "Drohnenflug",
+   "en": "Drone flight"
+  },
+  "note": {
+   "es": "Vista desde un dron",
+   "it": "Vista da un drone",
+   "de": "Blick aus der Drohne",
+   "en": "Seen from a drone"
+  },
+  "def": {
+   "es": "un pueblo de los Alpes nevado al atardecer",
+   "it": "un paese innevato delle Alpi al tramonto",
+   "de": "ein verschneites Alpendorf am Abend",
+   "en": "a snowy alpine village at dusk"
+  },
+  "prompt": "aerial drone shot flying forward over {x}, warm window lights, realistic, smooth camera motion, cinematic",
+  "size": "la",
+  "seconds": 3
+ },
+ {
+  "id": "m-silla",
+  "type": "mesh3d",
+  "title": {
+   "es": "Mueble en 3D",
+   "it": "Mobile in 3D",
+   "de": "Möbel in 3D",
+   "en": "Furniture in 3D"
+  },
+  "note": {
+   "es": "Archivo GLB para Blender o la web",
+   "it": "File GLB per Blender o web",
+   "de": "GLB-Datei für Blender oder Web",
+   "en": "GLB file for Blender or the web"
+  },
+  "def": {
+   "es": "un sillón de cuero antiguo",
+   "it": "una vecchia poltrona di pelle",
+   "de": "ein alter Ledersessel",
+   "en": "an old leather armchair"
+  },
+  "prompt": "{x}",
+  "top": 1
+ },
+ {
+  "id": "m-figura",
+  "type": "mesh3d",
+  "title": {
+   "es": "Figura para imprimir",
+   "it": "Statuetta da stampare",
+   "de": "Figur zum Drucken",
+   "en": "Figurine to print"
+  },
+  "note": {
+   "es": "Objetos para impresora 3D",
+   "it": "Oggetti per stampante 3D",
+   "de": "Objekte für den 3D-Drucker",
+   "en": "Objects for a 3D printer"
+  },
+  "def": {
+   "es": "un búho de piedra",
+   "it": "un gufo di pietra",
+   "de": "eine Eule aus Stein",
+   "en": "a stone owl"
+  },
+  "prompt": "small statue of {x}"
+ }
+]
