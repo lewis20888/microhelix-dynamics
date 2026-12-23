@@ -56,6 +56,8 @@ const live = () => !status ? '' : `<span><i class="dot ${status.chat === 'on' ? 
 const route = () => { const h = location.hash.slice(1); if (/^MHX-/i.test(h)) { invite = h.toUpperCase(); return 'inicio'; } return h || 'inicio'; };
 let invite = '';
 const TABS = [['inicio', 'home'], ['chat', 'chat'], ['crear', 'make'], ['plantillas', 'tpl'], ['mio', 'mine']];
+const INVITE = 'mendo20888@gmail.com'; // las peticiones de invitación llegan a este correo (el del aviso legal)
+const askMail = () => `mailto:${INVITE}?subject=${encodeURIComponent(t('invsubj'))}&body=${encodeURIComponent(t('invbody'))}`;
 const tabOf = r => ['imagen', 'video', '3d', 'crear'].includes(r) ? 'crear' : r === 'app' ? 'inicio' : r;
 
 function head() {
@@ -78,7 +80,7 @@ function openDoor() {
   } else {
     d.innerHTML = `<form method="dialog"><h2>${t('doorh')}</h2><p class="soft">${t('doorp')}</p><label class="f">${t('code')}<input type="text" class="code" id="code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="24" placeholder="MHX-XXXXX-XXXXX" value="${esc(invite)}"></label>
       <label class="ck"><input type="checkbox" id="adult"><span>${t('agree', {}).replace('{a}', '<a href="normas.html" target="_blank">').replace('{/a}', '</a>')}</span></label><p class="bad" id="doorbad" hidden></p>
-      <div class="row"><button class="go" id="doorgo" disabled>${t('go')}</button><button type="button" data-a="x">${t('cancel')}</button></div><p class="soft">${t('nocode')}</p></form>`;
+      <div class="row"><button class="go" id="doorgo" disabled>${t('go')}</button><button type="button" data-a="x">${t('cancel')}</button></div><p class="soft">${t('nocode')}</p><a class="btn" href="${askMail()}">${t('askinv')}</a></form>`;
     const ok = () => { $('#doorgo').disabled = !$('#adult').checked || $('#code').value.replace(/\W/g, '').length < 10; };
     d.oninput = ok; ok();
   }
@@ -133,7 +135,7 @@ const card = p => `<button class="card" data-tpl="${esc(p.id)}">${p.type === 'vi
 const radios = (name, list, on) => list.map(([v, l]) => `<label><input type="radio" name="${name}" value="${v}"${v === on ? ' checked' : ''}><span>${l}</span></label>`).join('');
 
 function viewHome(m) {
-  m.innerHTML = `<div class="hero"><div><h1>${t('h1')}</h1><p class="lead">${t('lead')}</p>
+  m.innerHTML = `<div class="hero"><div><h1>${t('h1')}</h1><p class="lead">${t('lead')} <a href="${askMail()}">${t('askinv2')}</a></p>
     <form class="ask" id="ask"><textarea id="askt" rows="2" aria-label="${t('askph')}" placeholder="${t('askph')}"></textarea><div class="row"><fieldset class="seg">${radios('what', [['chat', t('chat')], ['imagen', t('image')], ['video', t('video')], ['3d', '3D']], 'chat')}</fieldset><button class="go">${t('send')}</button></div></form>
     <div class="live">${live()}</div></div>
     <div class="holo"><canvas aria-label="Avatar"></canvas><fieldset class="seg" aria-label="${t('holo')}">${[['c', '◎', 'core'], ['f', '♀\uFE0E', 'woman'], ['m', '♂\uFE0E', 'man']].map(([v, s, k]) => `<label title="${t(k)}"><input type="radio" name="holo" value="${v}" aria-label="${t(k)}"${mem.get('avatar', 'c') === v ? ' checked' : ''}><span>${s}</span></label>`).join('')}</fieldset></div></div>
