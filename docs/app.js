@@ -80,16 +80,26 @@ function openDoor() {
   } else {
     d.innerHTML = `<form method="dialog"><h2>${t('doorh')}</h2><p class="soft">${t('doorp')}</p><label class="f">${t('code')}<input type="text" class="code" id="code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="24" placeholder="MHX-XXXXX-XXXXX" value="${esc(invite)}"></label>
       <label class="ck"><input type="checkbox" id="adult"><span>${t('agree', {}).replace('{a}', '<a href="normas.html" target="_blank">').replace('{/a}', '</a>')}</span></label><p class="bad" id="doorbad" hidden></p>
-      <div class="row"><button class="go" id="doorgo" disabled>${t('go')}</button><button type="button" data-a="x">${t('cancel')}</button></div><p class="soft">${t('nocode')}</p><a class="btn" href="${askMail()}">${t('askinv')}</a></form>`;
+      <div class="row"><button class="go" id="doorgo" disabled>${t('go')}</button><button type="button" data-a="x">${t('cancel')}</button></div><p class="soft">${t('nocode')}</p><button type="button" class="btn" data-a="inv">${t('askinv')}</button></form>`;
     const ok = () => { $('#doorgo').disabled = !$('#adult').checked || $('#code').value.replace(/\W/g, '').length < 10; };
     d.oninput = ok; ok();
   }
+  if (!d.open) d.showModal();
+}
+function showInvite() {
+  const d = $('#door'); d.oninput = null;
+  d.innerHTML = `<div class="in"><h2>${t('invh')}</h2><p class="soft">${t('nocode')}</p>
+    <p>${t('invto')}</p><div class="row" style="align-items:center;gap:8px"><code class="box" style="flex:1;word-break:break-all">${INVITE}</code><button type="button" data-a="invcopy" class="go">${t('invcopy')}</button></div>
+    <p class="soft" style="margin-top:12px">${t('invmsg')}</p><pre class="box" style="white-space:pre-wrap">${esc(t('invsubj'))}\n\n${esc(t('invbody'))}</pre>
+    <div class="row"><a class="btn" href="${askMail()}">${t('askinv')}</a><button type="button" data-a="x" class="go">${t('cancel')}</button></div></div>`;
   if (!d.open) d.showModal();
 }
 let byeT = 0;
 $('#door').addEventListener('click', e => {
   const a = e.target.dataset?.a;
   if (a === 'x') $('#door').close();
+  if (a === 'inv') showInvite();
+  if (a === 'invcopy') copy(INVITE);
   if (a === 'key') copy(key);
   if (a === 'bye') { if (Date.now() - byeT < 6000) { sign(null); $('#door').close(); draw(); } else { byeT = Date.now(); toast(t('bye2')); } }
 });
@@ -135,7 +145,7 @@ const card = p => `<button class="card" data-tpl="${esc(p.id)}">${p.type === 'vi
 const radios = (name, list, on) => list.map(([v, l]) => `<label><input type="radio" name="${name}" value="${v}"${v === on ? ' checked' : ''}><span>${l}</span></label>`).join('');
 
 function viewHome(m) {
-  m.innerHTML = `<div class="hero"><div><h1>${t('h1')}</h1><p class="lead">${t('lead')} <a href="${askMail()}">${t('askinv2')}</a></p>
+  m.innerHTML = `<div class="hero"><div><h1>${t('h1')}</h1><p class="lead">${t('lead')} <a href="#" data-inv>${t('askinv2')}</a></p>
     <form class="ask" id="ask"><textarea id="askt" rows="2" aria-label="${t('askph')}" placeholder="${t('askph')}"></textarea><div class="row"><fieldset class="seg">${radios('what', [['chat', t('chat')], ['imagen', t('image')], ['video', t('video')], ['3d', '3D']], 'chat')}</fieldset><button class="go">${t('send')}</button></div></form>
     <div class="live">${live()}</div></div>
     <div class="holo"><canvas aria-label="Avatar"></canvas><fieldset class="seg" aria-label="${t('holo')}">${[['c', '◎', 'core'], ['f', '♀\uFE0E', 'woman'], ['m', '♂\uFE0E', 'man']].map(([v, s, k]) => `<label title="${t(k)}"><input type="radio" name="holo" value="${v}" aria-label="${t(k)}"${mem.get('avatar', 'c') === v ? ' checked' : ''}><span>${s}</span></label>`).join('')}</fieldset></div></div>
@@ -164,6 +174,7 @@ function viewTemplates(m) {
   $('#kinds').onchange = e => { tplKind = e.target.value; fill(); }; fill();
 }
 document.addEventListener('click', e => {
+  const iv = e.target.closest?.('[data-inv]'); if (iv) { e.preventDefault(); showInvite(); return; }
   const c = e.target.closest?.('[data-tpl]'); if (!c) return;
   const p = templates.find(x => x.id === c.dataset.tpl), r = KINDS[p.type];
   draft[r] = { tpl: p.id, v: loc(p.def), size: p.size, quality: p.quality, seconds: p.seconds }; location.hash === '#' + r ? draw() : location.hash = '#' + r; scrollTo(0, 0);
