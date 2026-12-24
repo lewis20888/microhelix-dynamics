@@ -95,6 +95,8 @@ export const T = {
   m_video_hq: ['de 10 a 15 minutos', 'da 10 a 15 minuti', '10 bis 15 Minuten', '10 to 15 minutes'],
   hqv: ['Calidad alta: un modelo de vídeo más grande, más realista. Se crea solo a partir del texto y dura hasta 5 s.', 'Alta qualità: un modello video più grande e realistico. Si crea solo dal testo e dura fino a 5 s.', 'Hohe Qualität: ein größeres, realistischeres Videomodell. Entsteht nur aus Text und dauert bis zu 5 s.', 'High quality: a bigger, more realistic video model. Made from text only, up to 5 s long.'],
   m_mesh3d: ['de 3 a 5 minutos', 'da 3 a 5 minuti', '3 bis 5 Minuten', '3 to 5 minutes'],
+  m_mesh3d_hq: ['de 5 a 8 minutos', 'da 5 a 8 minuti', '5 bis 8 Minuten', '5 to 8 minutes'],
+  hq3: ['Calidad alta: malla rehecha y texturas PBR (color, metal, rugosidad y relieve). Tarda más y el archivo pesa más.', 'Alta qualità: mesh rifatta e texture PBR (colore, metallo, rugosità e rilievo). Ci mette di più e il file pesa di più.', 'Hohe Qualität: neu aufgebautes Netz und PBR-Texturen (Farbe, Metall, Rauheit und Relief). Dauert länger, die Datei ist größer.', 'High quality: rebuilt mesh and PBR textures (color, metal, roughness and surface detail). Takes longer and the file is bigger.'],
   none: ['Aquí aparecerá lo que crees.', 'Qui apparirà ciò che crei.', 'Hier erscheint, was du erstellst.', 'What you create will show up here.'],
   none2: ['Todavía no has creado nada.', 'Non hai ancora creato nulla.', 'Du hast noch nichts erstellt.', 'You have not created anything yet.'],
   queued: ['En cola', 'In coda', 'In der Warteschlange', 'In the queue'], running: ['Creando…', 'Creazione in corso…', 'Wird erstellt …', 'Creating…'],
