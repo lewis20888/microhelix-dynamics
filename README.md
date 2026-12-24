@@ -2,6 +2,8 @@
 
 **Español** · [English](#english)
 
+🌐 **Web: [microhelix-dynamics.de](https://microhelix-dynamics.de)** · Chat con IA y estudio para crear imágenes, vídeos y modelos 3D con IA en un servidor propio. Piloto gratuito con invitación.
+
 Agente personal para tu teléfono: le hablas o le escribes y ejecuta la tarea por ti. Funciona con la IA que tú elijas:
 
 - **Gratis:** Google Gemini, Groq, OpenRouter, Mistral o Cerebras.
@@ -37,12 +39,14 @@ Agente personal para tu teléfono: le hablas o le escribes y ejecuta la tarea po
 
 Agente IA es gratis. Si te resulta útil, puedes invitar a un café con una donación voluntaria por **[PayPal](https://www.paypal.com/donate/?business=mendo20888%40gmail.com&currency_code=EUR)**. Donar no desbloquea nada: todo está incluido.
 
-Contacto: mendo20888@gmail.com · [Política de privacidad](https://microhelix-dynamics.de/privacy-policy.html)
+Contacto: mendo20888@gmail.com · [Web](https://microhelix-dynamics.de) · [Política de privacidad](https://microhelix-dynamics.de/privacy-policy.html)
 
 ---
 
 <a id="english"></a>
 ## English
+
+🌐 **Website: [microhelix-dynamics.de](https://microhelix-dynamics.de)** · AI chat and a studio to create images, videos and 3D models with AI on our own server. Free invite-only pilot.
 
 Personal agent for your phone: talk or type and it carries out the task for you. It works with the AI you choose:
 
@@ -79,4 +83,4 @@ Personal agent for your phone: talk or type and it carries out the task for you.
 
 Agente IA is free. If it is useful to you, you can buy me a coffee with a voluntary **[PayPal](https://www.paypal.com/donate/?business=mendo20888%40gmail.com&currency_code=EUR)** donation. Donating unlocks nothing: everything is included.
 
-Contact: mendo20888@gmail.com · [Privacy policy](https://microhelix-dynamics.de/privacy-policy.html)
+Contact: mendo20888@gmail.com · [Website](https://microhelix-dynamics.de) · [Privacy policy](https://microhelix-dynamics.de/privacy-policy.html)
