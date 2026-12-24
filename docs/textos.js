@@ -92,6 +92,8 @@ export const T = {
   m_image_hq: ['1 o 2 minutos', '1 o 2 minuti', '1 bis 2 Minuten', '1 to 2 minutes'],
   m_video: ['2 o 3 minutos', '2 o 3 minuti', '2 bis 3 Minuten', '2 to 3 minutes'],
   m_video10: ['unos 3 minutos (dos tramos de 5 s seguidos)', 'circa 3 minuti (due tratti da 5 s di fila)', 'etwa 3 Minuten (zwei 5-s-Abschnitte hintereinander)', 'about 3 minutes (two 5 s parts in a row)'],
+  m_video_hq: ['de 10 a 15 minutos', 'da 10 a 15 minuti', '10 bis 15 Minuten', '10 to 15 minutes'],
+  hqv: ['Calidad alta: un modelo de vídeo más grande, más realista. Se crea solo a partir del texto y dura hasta 5 s.', 'Alta qualità: un modello video più grande e realistico. Si crea solo dal testo e dura fino a 5 s.', 'Hohe Qualität: ein größeres, realistischeres Videomodell. Entsteht nur aus Text und dauert bis zu 5 s.', 'High quality: a bigger, more realistic video model. Made from text only, up to 5 s long.'],
   m_mesh3d: ['de 3 a 5 minutos', 'da 3 a 5 minuti', '3 bis 5 Minuten', '3 to 5 minutes'],
   none: ['Aquí aparecerá lo que crees.', 'Qui apparirà ciò che crei.', 'Hier erscheint, was du erstellst.', 'What you create will show up here.'],
   none2: ['Todavía no has creado nada.', 'Non hai ancora creato nulla.', 'Du hast noch nichts erstellt.', 'You have not created anything yet.'],

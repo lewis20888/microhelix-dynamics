@@ -182,8 +182,8 @@ document.addEventListener('click', e => {
 
 // ------------------------------------------------------------------ crear
 const draft = { imagen: {}, video: {}, '3d': {} };
-const SIZES = { image: { sq: '640x640', po: '512x768', la: '768x512' }, image_hq: { sq: '1024x1024', po: '768x1024', la: '1024x768' }, video: { la: '640x352', po: '352x640' } };
-const COST = () => status?.costs || { image: 1, image_hq: 3, video: 5, video10: 10, mesh3d: 8 };
+const SIZES = { image: { sq: '640x640', po: '512x768', la: '768x512' }, image_hq: { sq: '1024x1024', po: '768x1024', la: '1024x768' }, video: { la: '640x352', po: '352x640' }, video_hq: { la: '832x480', po: '480x832' } };
+const COST = () => status?.costs || { image: 1, image_hq: 3, video: 5, video10: 10, video_hq: 15, mesh3d: 8 };
 const money = n => n === 1 ? t('one') : t('credits', { n });
 
 async function picture(file, max = 1280) { // reduce la imagen y le quita los datos ocultos (GPS, cámara…)
@@ -193,20 +193,22 @@ async function picture(file, max = 1280) { // reduce la imagen y le quita los da
 }
 function viewTool(m, r) {
   const type = { imagen: 'image', video: 'video', '3d': 'mesh3d' }[r], d = draft[r], p = templates.find(x => x.id === d.tpl);
-  const hq = () => type === 'image' && d.quality === 'high', kind = () => hq() ? 'image_hq' : type;
+  const hq = () => (type === 'image' || type === 'video') && d.quality === 'high', kind = () => hq() ? type + '_hq' : type;
+  if (type === 'video' && hq() && +d.seconds === 10) d.seconds = 5; // la calidad alta llega hasta 5 s
   d.size ??= type === 'video' ? 'la' : type === 'image' ? 'sq' : undefined; d.seconds ??= 5;
   m.innerHTML = `<div class="tool"><form id="f"><fieldset class="seg">${radios('tool', [['imagen', t('image')], ['video', t('video')], ['3d', '3D']], r)}</fieldset>
     ${p ? `<div class="row"><h3>${esc(loc(p.title))}</h3><button type="button" class="small" id="untpl">${t('drop')}</button></div><label class="f">${t('var')}<input type="text" id="p" maxlength="300" value="${esc(d.v)}"></label>`
       : `<label class="f">${t('prompt')}<textarea id="p" maxlength="1200" placeholder="${t('ph_' + type)}">${esc(d.prompt)}</textarea></label>`}
     ${type === 'mesh3d' ? '' : `<fieldset class="seg"><legend>${t('shape')}</legend>${radios('size', Object.keys(SIZES[type]).map(k => [k, t(k)]), d.size)}</fieldset>`}
     ${type === 'image' ? `<fieldset class="seg"><legend>${t('qual')}</legend>${radios('quality', [['fast', `${t('fast')} · ${money(COST().image)}`], ['high', `${t('high')} · ${money(COST().image_hq)}`]], d.quality || 'fast')}</fieldset>` : ''}
-    ${type === 'video' ? `<fieldset class="seg"><legend>${t('secs')}</legend>${radios('seconds', [[3, '3 s'], [5, '5 s'], [10, '10 s']], +d.seconds)}</fieldset>` : ''}
-    ${type === 'image' || p ? '' : `<div class="drop"><b>${t(type === 'video' ? 'start' : 'start3')}</b>${d.image ? `<img src="${esc(d.image)}" alt="">` : ''}<span class="soft">${type === 'mesh3d' ? t('startp3') + ' ' : ''}${t('startp')}</span><div class="row"><label class="btn small">${t('pick')}<input type="file" id="pic" accept="image/png,image/jpeg,image/webp" hidden></label>${d.image ? `<button type="button" class="small" id="nopic">${t('drop')}</button>` : ''}</div></div>`}
+    ${type === 'video' ? `<fieldset class="seg"><legend>${t('qual')}</legend>${radios('quality', [['fast', `${t('fast')} · ${money(COST().video)}`], ['high', `${t('high')} · ${money(COST().video_hq || 15)}`]], d.quality || 'fast')}</fieldset>${hq() ? `<p class="soft">${t('hqv')}</p>` : ''}` : ''}
+    ${type === 'video' ? `<fieldset class="seg"><legend>${t('secs')}</legend>${radios('seconds', hq() ? [[3, '3 s'], [5, '5 s']] : [[3, '3 s'], [5, '5 s'], [10, '10 s']], +d.seconds)}</fieldset>` : ''}
+    ${type === 'image' || p || hq() ? '' : `<div class="drop"><b>${t(type === 'video' ? 'start' : 'start3')}</b>${d.image ? `<img src="${esc(d.image)}" alt="">` : ''}<span class="soft">${type === 'mesh3d' ? t('startp3') + ' ' : ''}${t('startp')}</span><div class="row"><label class="btn small">${t('pick')}<input type="file" id="pic" accept="image/png,image/jpeg,image/webp" hidden></label>${d.image ? `<button type="button" class="small" id="nopic">${t('drop')}</button>` : ''}</div></div>`}
     <button class="go" id="make"></button><p class="soft" id="eta"></p><div class="live">${live()}</div></form><div class="out" id="out"></div></div>`;
-  const long = () => type === 'video' && +d.seconds === 10, cost = () => long() ? COST().video10 || COST().video * 2 : COST()[kind()];
+  const long = () => type === 'video' && !hq() && +d.seconds === 10, cost = () => long() ? COST().video10 || COST().video * 2 : COST()[kind()];
   const price = () => { $('#make').textContent = t('create', { n: money(cost()) }); $('#eta').textContent = t('time', { m: t('m_' + kind() + (long() ? '10' : '')) }); }; price();
   const f = $('#f');
-  f.oninput = e => { const n = e.target.name; if (e.target.id === 'p') d[p ? 'v' : 'prompt'] = e.target.value; else if (n === 'tool') location.hash = '#' + e.target.value; else if (n) { d[n] = e.target.value; price(); } };
+  f.oninput = e => { const n = e.target.name; if (e.target.id === 'p') d[p ? 'v' : 'prompt'] = e.target.value; else if (n === 'tool') location.hash = '#' + e.target.value; else if (n) { d[n] = e.target.value; if (n === 'quality' && type === 'video') viewTool(m, r); else price(); } };
   if ($('#pic')) $('#pic').onchange = async e => { try { d.image = await picture(e.target.files[0]); viewTool(m, r); } catch { toast(t('e400')); } };
   if ($('#nopic')) $('#nopic').onclick = () => { delete d.image; viewTool(m, r); };
   if ($('#untpl')) $('#untpl').onclick = () => { draft[r] = { prompt: d.v }; viewTool(m, r); };
@@ -215,7 +217,7 @@ function viewTool(m, r) {
     if (!said && !(type === 'mesh3d' && d.image)) { toast(t('empty')); $('#p').focus(); return; }
     guard(async () => {
       const b = $('#make'); if (b) b.disabled = true;
-      const body = { enhance: true, ...(said && { prompt: p ? p.prompt.replace('{x}', said) : said }), ...(type !== 'mesh3d' && { size: SIZES[kind()][d.size] }), ...(hq() && { quality: 'high' }), ...(type === 'video' && { seconds: +d.seconds }), ...(d.image && !p && { image: d.image }) };
+      const body = { enhance: true, ...(said && { prompt: p ? p.prompt.replace('{x}', said) : said }), ...(type !== 'mesh3d' && { size: SIZES[kind()][d.size] }), ...(hq() && { quality: 'high' }), ...(type === 'video' && { seconds: +d.seconds }), ...(d.image && !p && !hq() && { image: d.image }) };
       if (p?.negative) body.negative_prompt = p.negative;
       try {
         const j = await call(MEDIA, '/v1/' + type, { body }); notes[j.job_id] = { p: said, tpl: p?.id, r }; mem.set('notes', notes); jobs.unshift(j); if (me) me.media_credits = j.credits_left; head(); list(); watch(); pulse();

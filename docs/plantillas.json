@@ -428,6 +428,33 @@
   "seconds": 10
  },
  {
+  "id": "v-zorro",
+  "type": "video",
+  "title": {
+   "es": "Animal en calidad alta",
+   "it": "Animale in alta qualità",
+   "de": "Tier in hoher Qualität",
+   "en": "Animal in high quality"
+  },
+  "note": {
+   "es": "Modelo grande: más realista (hasta 5 s)",
+   "it": "Modello grande: più realistico (fino a 5 s)",
+   "de": "Großes Modell: realistischer (bis 5 s)",
+   "en": "Big model: more realistic (up to 5 s)"
+  },
+  "def": {
+   "es": "un zorro rojo corriendo por la nieve en un bosque de pinos",
+   "it": "una volpe rossa che corre nella neve in un bosco di pini",
+   "de": "ein Rotfuchs, der durch den Schnee in einem Kiefernwald läuft",
+   "en": "a red fox running through fresh snow in a pine forest"
+  },
+  "prompt": "{x} at golden hour, cinematic tracking shot, realistic fur detail, soft breath vapor",
+  "size": "la",
+  "seconds": 5,
+  "quality": "high",
+  "top": 1
+ },
+ {
   "id": "m-silla",
   "type": "mesh3d",
   "title": {
