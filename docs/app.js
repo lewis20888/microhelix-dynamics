@@ -1,5 +1,11 @@
 import { T, LANGS, NAMES } from './textos.js';
 
+if (location.hostname.endsWith('.')) {
+  location.replace(
+    `${location.protocol}//${location.hostname.replace(/\.+$/, '')}${location.port ? ':' + location.port : ''}${location.pathname}${location.search}${location.hash}`
+  );
+}
+
 const API = 'https://api.microhelix-dynamics.de', MEDIA = 'https://media.microhelix-dynamics.de';
 const TEST = ['localhost', '127.0.0.1'].includes(location.hostname) ? location.origin : '';   // pruebas con un servidor simulado
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
